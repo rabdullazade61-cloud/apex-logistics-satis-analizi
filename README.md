@@ -40,8 +40,7 @@ Bu layihə həmin faylı **təmizləməkdən, modelləşdirməkdən və biznes �
 
 <div align="center">
 
-![Dashboard]([assets/dashboard.png](https://raw.githubusercontent.com/İSTİFADƏÇİ_ADI/REPO_ADI/main/assets/dashboard.png))
-
+![Dashboard](assets/dashboard.png)
 *Yekun nəticə: Power BI-də hazırlanmış interaktiv "Satış Analizi Dashboard"*
 
 </div>
